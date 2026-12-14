@@ -1,0 +1,17 @@
+2026-12-14T04:02:25Z	INFO	[misconfig] Misconfiguration scanning is enabled
+2026-12-14T04:02:25Z	INFO	[checks-client] Using existing checks from cache	path="/home/ali/.cache/trivy/policy/content"
+2026-12-14T04:02:26Z	INFO	[terraform scanner] Scanning root module	file_path="."
+2026-12-14T04:02:26Z	WARN	[terraform parser] Variable values were not found in the environment or variable files. Evaluating may not work correctly.	module="root" variables="flask_secret_key, postgres_db, postgres_password, postgres_user"
+2026-12-14T04:02:26Z	INFO	Detected config files	num=1
+
+Report Summary
+
+┌────────┬───────────┬───────────────────┐
+│ Target │   Type    │ Misconfigurations │
+├────────┼───────────┼───────────────────┤
+│ .      │ terraform │         0         │
+└────────┴───────────┴───────────────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+

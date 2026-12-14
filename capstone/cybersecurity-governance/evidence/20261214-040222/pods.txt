@@ -1,0 +1,16 @@
+NAMESPACE     NAME                                                   READY   STATUS      RESTARTS      AGE
+default       db-dc58849df-xc9fp                                     1/1     Running     2 (56d ago)   63d
+default       web-74b9f7bf9c-gwmx4                                   1/1     Running     6 (56m ago)   63d
+default       web-74b9f7bf9c-xl58d                                   1/1     Running     6 (56m ago)   63d
+kube-system   coredns-7cfb7bc9c7-tm2mh                               1/1     Running     3 (56d ago)   70d
+kube-system   helm-install-traefik-9m249                             0/1     Completed   2 (70d ago)   70d
+kube-system   helm-install-traefik-crd-cqt7b                         0/1     Completed   0             70d
+kube-system   local-path-provisioner-77b9867795-nsq2w                1/1     Running     3 (56d ago)   70d
+kube-system   metrics-server-6dc596dfb8-zz6fb                        1/1     Running     3 (56d ago)   70d
+kube-system   svclb-traefik-26918616-jq8l4                           2/2     Running     6 (56d ago)   70d
+kube-system   traefik-7c8544f77-crvtv                                1/1     Running     3 (56d ago)   70d
+monitoring    prometheus-grafana-7f59475c7b-msg8x                    3/3     Running     3 (56d ago)   56d
+monitoring    prometheus-kube-prometheus-operator-67bb858f8d-94kxh   1/1     Running     1 (56d ago)   56d
+monitoring    prometheus-kube-state-metrics-6bfc9c7c48-wj7mw         1/1     Running     1 (56d ago)   56d
+monitoring    prometheus-prometheus-kube-prometheus-prometheus-0     2/2     Running     2 (56d ago)   56d
+monitoring    prometheus-prometheus-node-exporter-44z76              1/1     Running     1 (56d ago)   56d

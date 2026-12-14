@@ -1,0 +1,11 @@
+{
+  "name": "web",
+  "resources": {
+    "limits": {
+      "ephemeral-storage": "512Mi"
+    },
+    "requests": {
+      "ephemeral-storage": "128Mi"
+    }
+  }
+}
