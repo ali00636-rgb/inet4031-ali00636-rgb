@@ -1,0 +1,29 @@
+Mon Dec 14 03:13:23 AM UTC 2026
+NAME       STATUS   ROLES           AGE   VERSION
+inet4031   Ready    control-plane   69d   v1.36.5+k3s1
+NAME                   READY   STATUS    RESTARTS       AGE
+db-dc58849df-xc9fp     1/1     Running   2 (55d ago)    63d
+web-74b9f7bf9c-gwmx4   1/1     Running   6 (7m5s ago)   63d
+web-74b9f7bf9c-xl58d   1/1     Running   6 (7m5s ago)   63d
+NAME                                                   READY   STATUS    RESTARTS      AGE
+prometheus-grafana-7f59475c7b-msg8x                    3/3     Running   3 (55d ago)   55d
+prometheus-kube-prometheus-operator-67bb858f8d-94kxh   1/1     Running   1 (55d ago)   55d
+prometheus-kube-state-metrics-6bfc9c7c48-wj7mw         1/1     Running   1 (55d ago)   55d
+prometheus-prometheus-kube-prometheus-prometheus-0     2/2     Running   2 (55d ago)   55d
+prometheus-prometheus-node-exporter-44z76              1/1     Running   1 (55d ago)   55d
+No resources found in default namespace.
+NAME      AGE
+default   69d
+NAME         TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+db           ClusterIP   10.43.179.193   <none>        5432/TCP   63d
+kubernetes   ClusterIP   10.43.0.1       <none>        443/TCP    69d
+web          ClusterIP   10.43.50.190    <none>        8080/TCP   63d
+=== Application Health ===
+{"status":"ok"}
+
+=== Prometheus Health ===
+{
+  "status": "success",
+  "targets": 11
+}
+=== GitHub Rulesets ===

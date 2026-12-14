@@ -1,0 +1,4 @@
+NAME         TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+db           ClusterIP   10.43.179.193   <none>        5432/TCP   63d
+kubernetes   ClusterIP   10.43.0.1       <none>        443/TCP    70d
+web          ClusterIP   10.43.50.190    <none>        8080/TCP   63d

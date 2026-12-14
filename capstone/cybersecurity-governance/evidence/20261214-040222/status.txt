@@ -1,0 +1,15 @@
+nodes exit_code=0
+pods exit_code=0
+network exit_code=0
+services exit_code=0
+health exit_code=0
+prometheus exit_code=0
+trivy exit_code=0
+gitleaks exit_code=0
+kube-score exit_code=1
+checkov exit_code=1
+trivy-config exit_code=0
+lynis exit_code=0
+rulesets exit_code=0
+rbac-secrets exit_code=1
+rbac-deployments exit_code=1

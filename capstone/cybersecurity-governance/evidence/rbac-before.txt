@@ -1,0 +1,16 @@
+=== Web Service Account ===
+
+=== Expected: no ===
+Can default account read secrets?
+no
+=== Expected: no ===
+Can default account delete deployments?
+no
+=== Monitoring Service Accounts ===
+NAME                                    AGE
+default                                 56d
+prometheus-grafana                      56d
+prometheus-kube-prometheus-operator     56d
+prometheus-kube-prometheus-prometheus   56d
+prometheus-kube-state-metrics           56d
+prometheus-prometheus-node-exporter     56d

@@ -1,0 +1,17 @@
+id,area,control,test,expected,status,evidence
+C-01,Image,No critical vulnerabilities,Trivy image scan,0 critical,Pass,evidence/trivy-before.json
+C-02,Image,No high severity vulnerabilities,Trivy image scan,0 high,Fail,evidence/trivy-before.json
+C-03,Repository,No detected committed secrets,Gitleaks history scan,0 findings,Pass,evidence/gitleaks-report.json
+C-04,Repository,Required repository ruleset exists,GitHub ruleset API,Protection ruleset present,Fail,evidence/rulesets.json
+C-05,Workload,Read-only container root filesystem,Kube-score scan,Read-only enabled,Fail,evidence/kube-score.txt
+C-06,Workload,Ephemeral storage limits configured,Kube-score scan,Storage limits present,Fail,evidence/kube-score.txt
+C-07,Workload,Database CPU limits configured,Kube-score scan,CPU limits present,Fail,evidence/kube-score.txt
+C-08,RBAC,Default account cannot read secrets,Kubectl auth can-i,no,Pass,evidence/rbac-before.txt
+C-09,RBAC,Default account cannot delete deployments,Kubectl auth can-i,no,Pass,evidence/rbac-before.txt
+C-10,Network,Database network policy exists,Kubectl get networkpolicy,db-clients present,Fail,evidence/environment-checkpoint.txt
+C-11,Network,Database service is internal,Kubectl get services,ClusterIP,Pass,evidence/environment-checkpoint.txt
+C-12,Network,Web service is internal,Kubectl get services,ClusterIP,Pass,evidence/environment-checkpoint.txt
+C-13,Process,Application health verified,HTTP health check,status ok,Pass,evidence/environment-checkpoint.txt
+C-14,Process,Monitoring query available,Prometheus API,status success,Pass,evidence/environment-checkpoint.txt
+C-15,Process,Infrastructure security checks pass,Checkov scan,0 failed checks,Fail,evidence/checkov.txt
+C-16,Process,Security tool versions documented,Tool version commands,Versions recorded,Pass,TOOL-VERSIONS.txt

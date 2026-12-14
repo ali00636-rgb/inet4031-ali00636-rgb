@@ -1,0 +1,25 @@
+=== Post-Remediation Verification ===
+Mon Dec 14 04:05:50 AM UTC 2026
+deployment "web" successfully rolled out
+{
+  "name": "web",
+  "resources": {
+    "limits": {
+      "ephemeral-storage": "512Mi"
+    },
+    "requests": {
+      "ephemeral-storage": "128Mi"
+    }
+  }
+}
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100     16 100     16   0      0   2660      0                              0100     16 100     16   0      0   2652      0                              0100     16 100     16   0      0   2647      0                              0
+HTTP/1.1 200 OK
+Server: Werkzeug/3.1.9 Python/3.12.14
+Date: Mon, 14 Dec 2026 04:05:50 GMT
+Content-Type: application/json
+Content-Length: 16
+Connection: close
+
+{"status":"ok"}
